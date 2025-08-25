@@ -58,11 +58,5 @@ This project demonstrates an end-to-end **automated retail analytics dashboard**
 
 ---
 
-## 📌 Author
-
-Made  by Varghese Jose  
-📧 Contact:[LinkedIn](https://www.linkedin.com/in/varghese-jose41)
-
----
 
 > Feel free to reuse, or build upon this project for your own analytics pipelines!
